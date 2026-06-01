@@ -1,0 +1,82 @@
+wwwroot\assets\css\animate.css
+wwwroot\assets\css\flex-slider.css
+wwwroot\assets\css\fontawesome.css
+wwwroot\assets\css\owl.css
+wwwroot\assets\css\templatemo-liberty-market.css
+wwwroot\assets\images\author-02.jpg
+wwwroot\assets\images\author-03.jpg
+wwwroot\assets\images\author.jpg
+wwwroot\assets\images\banner-01.png
+wwwroot\assets\images\banner-02.png
+wwwroot\assets\images\banner-bg.jpg
+wwwroot\assets\images\category-collection-dec.png
+wwwroot\assets\images\collection-01.jpg
+wwwroot\assets\images\create-yours.jpg
+wwwroot\assets\images\current-01.jpg
+wwwroot\assets\images\current-02.jpg
+wwwroot\assets\images\current-03.jpg
+wwwroot\assets\images\current-04.jpg
+wwwroot\assets\images\dark-bg.jpg
+wwwroot\assets\images\discover-01.jpg
+wwwroot\assets\images\discover-02.jpg
+wwwroot\assets\images\discover-03.jpg
+wwwroot\assets\images\discover-04.jpg
+wwwroot\assets\images\discover-05.jpg
+wwwroot\assets\images\discover-06.jpg
+wwwroot\assets\images\featured-01.jpg
+wwwroot\assets\images\featured-02.jpg
+wwwroot\assets\images\featured-03.jpg
+wwwroot\assets\images\featured-04.jpg
+wwwroot\assets\images\heading-bg.jpg
+wwwroot\assets\images\icon-01.png
+wwwroot\assets\images\icon-02.png
+wwwroot\assets\images\icon-03.png
+wwwroot\assets\images\icon-04.png
+wwwroot\assets\images\icon-05.png
+wwwroot\assets\images\icon-06.png
+wwwroot\assets\images\item-details-01.jpg
+wwwroot\assets\images\logo.png
+wwwroot\assets\images\main-bg.jpg
+wwwroot\assets\images\market-01.jpg
+wwwroot\assets\images\single-author.jpg
+wwwroot\assets\js\custom.js
+wwwroot\assets\js\isotope.js
+wwwroot\assets\js\isotope.min.js
+wwwroot\assets\js\owl-carousel.js
+wwwroot\assets\js\popup.js
+wwwroot\assets\js\tabs.js
+wwwroot\assets\webfonts\fa-brands-400.ttf
+wwwroot\assets\webfonts\fa-brands-400.woff2
+wwwroot\assets\webfonts\fa-regular-400.ttf
+wwwroot\assets\webfonts\fa-regular-400.woff2
+wwwroot\assets\webfonts\fa-solid-900.ttf
+wwwroot\assets\webfonts\fa-solid-900.woff2
+wwwroot\assets\webfonts\fa-v4compatibility.ttf
+wwwroot\assets\webfonts\fa-v4compatibility.woff2
+wwwroot\admin\assets\css\styles.css
+wwwroot\admin\assets\demo\chart-area-demo.js
+wwwroot\admin\assets\demo\chart-bar-demo.js
+wwwroot\admin\assets\demo\chart-pie-demo.js
+wwwroot\admin\assets\demo\datatables-demo.js
+wwwroot\admin\assets\img\error-404-monochrome.svg
+wwwroot\admin\assets\js\datatables-simple-demo.js
+wwwroot\admin\assets\js\scripts.js
+C:\Users\ll novbe\OneDrive\Desktop\Sim3\wwwroot\assets\css\animate.css
+C:\Users\ll novbe\OneDrive\Desktop\Sim3\wwwroot\assets\css\flex-slider.css
+C:\Users\ll novbe\OneDrive\Desktop\Sim3\wwwroot\assets\css\fontawesome.css
+C:\Users\ll novbe\OneDrive\Desktop\Sim3\wwwroot\assets\css\owl.css
+C:\Users\ll novbe\OneDrive\Desktop\Sim3\wwwroot\assets\css\templatemo-liberty-market.css
+C:\Users\ll novbe\OneDrive\Desktop\Sim3\wwwroot\assets\js\custom.js
+C:\Users\ll novbe\OneDrive\Desktop\Sim3\wwwroot\assets\js\isotope.js
+C:\Users\ll novbe\OneDrive\Desktop\Sim3\wwwroot\assets\js\isotope.min.js
+C:\Users\ll novbe\OneDrive\Desktop\Sim3\wwwroot\assets\js\owl-carousel.js
+C:\Users\ll novbe\OneDrive\Desktop\Sim3\wwwroot\assets\js\popup.js
+C:\Users\ll novbe\OneDrive\Desktop\Sim3\wwwroot\assets\js\tabs.js
+C:\Users\ll novbe\OneDrive\Desktop\Sim3\wwwroot\admin\assets\css\styles.css
+C:\Users\ll novbe\OneDrive\Desktop\Sim3\wwwroot\admin\assets\demo\chart-area-demo.js
+C:\Users\ll novbe\OneDrive\Desktop\Sim3\wwwroot\admin\assets\demo\chart-bar-demo.js
+C:\Users\ll novbe\OneDrive\Desktop\Sim3\wwwroot\admin\assets\demo\chart-pie-demo.js
+C:\Users\ll novbe\OneDrive\Desktop\Sim3\wwwroot\admin\assets\demo\datatables-demo.js
+C:\Users\ll novbe\OneDrive\Desktop\Sim3\wwwroot\admin\assets\img\error-404-monochrome.svg
+C:\Users\ll novbe\OneDrive\Desktop\Sim3\wwwroot\admin\assets\js\datatables-simple-demo.js
+C:\Users\ll novbe\OneDrive\Desktop\Sim3\wwwroot\admin\assets\js\scripts.js
